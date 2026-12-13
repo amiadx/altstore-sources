@@ -29,11 +29,11 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "2026.1204.0",
-          "date": "2026-12-04T15:31:30Z",
-          "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1204.0-tachyon/osu.iOS.ipa",
+          "buildVersion": "2026.1211.1",
+          "date": "2026-12-13T03:33:13Z",
+          "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1211.1-tachyon/osu.iOS.ipa",
           "localizedDescription": "auto updated",
-          "size": 269319263
+          "size": 269430038
         }
       ]
     }
