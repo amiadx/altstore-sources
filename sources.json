@@ -12,11 +12,11 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "2026.1117.0",
-          "date": "2026-11-17T13:59:04Z",
-          "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1117.0-lazer/osu.iOS.ipa",
+          "buildVersion": "2026.1223.1",
+          "date": "2026-12-23T16:06:51Z",
+          "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1223.1-lazer/osu.iOS.ipa",
           "localizedDescription": "auto updated",
-          "size": 269016022
+          "size": 269844589
         }
       ]
     },
@@ -29,11 +29,11 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "2026.1222.0",
-          "date": "2026-12-21T18:23:50Z",
-          "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1222.0-tachyon/osu.iOS.ipa",
+          "buildVersion": "2026.1223.0",
+          "date": "2026-12-23T16:06:51Z",
+          "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1223.0-tachyon/osu.iOS.ipa",
           "localizedDescription": "auto updated",
-          "size": 269731190
+          "size": 269848663
         }
       ]
     }
